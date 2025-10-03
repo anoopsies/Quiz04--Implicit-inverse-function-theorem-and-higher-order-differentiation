@@ -1,8 +1,6 @@
-# Quiz04--Implicit-inverse-function-theorem-and-higher-order-differentiation
 <html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>Quiz: Implicit, Inverse function theorem and Higher-Order Differentiation(by AnoopSV)</title>
   <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
   <script id="MathJax-script" async
     src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
@@ -18,7 +16,7 @@
   </style>
 </head>
 <body>
-  <h2>Quiz: Implicit, Inverse, and Higher-Order Differentiation</h2>
+  <h2>Quiz 04: Implicit, Inverse, and Higher-Order Differentiation(by AnoopSV)</h2>
   <form id="quizForm">
 
     <div class="question">
